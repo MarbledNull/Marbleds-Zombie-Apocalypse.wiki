@@ -19,6 +19,7 @@
 - Tweaked Mutant Zombie cap, now only 6 can exist in a world
 - Tweaked Zombie cap, now only 500 can exist in a world
 - Tweak gun damages
+- Disabled some of bloat items/blocks (wip)
 - Fixed first join message
 - Removed Day Counter & Hud Texts mods (Caused issues)
 - Removed the zombie caps except for mutants
