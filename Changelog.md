@@ -1,6 +1,7 @@
 ## 1.20.1-1.5.0 "The October Update"
 - Updated most mods to newest versions
 - Now has an official disclaimer
+- Now has a official wiki
 - Cities are now enabled by default
 - Blood moons! a rare chance, a blood moon event can occur, increasing Zombie spawning
 - Zombies can now summon aid (sometimes 1)
