@@ -22,6 +22,7 @@
 - Tweak gun damages
 - Disabled some of bloat items/blocks (wip)
 - Fixed first join message
+- Fixed "Phanton" Zombies. Upon a Zombies death, there was a chance for it to not to despawn and to remain until a restart.
 - Removed Day Counter & Hud Texts mods (Caused issues)
 - Removed the zombie caps except for mutants
 - Removed some mods
