@@ -23,3 +23,5 @@
 - Fixed first join message
 - Removed Day Counter & Hud Texts mods (Caused issues)
 - Removed the zombie caps except for mutants
+- Removed some mods
+- Removed Zombie cap
