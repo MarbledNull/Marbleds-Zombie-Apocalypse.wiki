@@ -1,1 +1,25 @@
-e
+1.20.-1.5.0 "The October Update"
+
+- Updated most mods to newest versions
+- Now has an official disclaimer
+- Cities are now enabled by default
+- Blood moons! a rare chance, a blood moon event can occur, increasing Zombie spawning
+- Zombies can now summon aid (sometimes 1)
+- Zombies are now summoned when a Mutant is killed (up to 7)
+- Planes now explode and leave fire upon crash
+- Added Guard Villagers! You can now find Military personnel(Guards) guarding and patrolling villages. They wield Machetes, Pistols, and Assault Rifles. There is also a secret Guard variant :)
+- Added Scorched Guns 2! Currently removing all extra content such as guns, armors, ect. Only leaving some decorative blocks, turrets, grenades, and ammo boxes
+- Several performance tweaks
+- Increased amount of Zombies summoned by Mutants upon death
+- Buffed Mutants health, speed, and damage
+- Added 2 new Repeatables quests! Reinforcements and Special Delivery. (not survival friendly until 1.6.0)
+- Zombies now spawn with full suits of armor or armor pieces (the better the armor, the lower chance of a zombie spawning with it)
+- Switched difficulty scaling mods, should hopefully fix issues such as dead zombies not despawning
+- Added e4mc! Now play with your friends without a server
+- Added more QoL mods (Configured, MrCrayfish's Furniture Mod, Camera Overhaul Reforged, Biomes O' Plenty, and more)
+- Tweaked Mutant Zombie cap, now only 6 can exist in a world
+- Tweaked Zombie cap, now only 500 can exist in a world
+- Tweak gun damages
+- Fixed first join message
+- Removed Day Counter & Hud Texts mods (Caused issues)
+- Removed the zombie caps except for mutants
