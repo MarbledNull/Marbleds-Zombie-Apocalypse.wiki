@@ -1,1 +1,1 @@
-wip
+Welcome to the Marbled's Zombie Apocalypse wiki!
