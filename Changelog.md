@@ -17,7 +17,7 @@
 - Switched difficulty scaling mods, should hopefully fix issues such as dead zombies not despawning
 - Added e4mc! Now play with your friends without a server
 - Added more QoL mods (Configured, MrCrayfish's Furniture Mod, Camera Overhaul Reforged, Biomes O' Plenty, and more)
-- Tweaked Mutant Zombie cap, now only 6 can exist in a world
+- Tweaked Mutant Zombie cap, now only 3 can exist in a world
 - Tweaked Zombie cap, now only 500 can exist in a world
 - Tweak gun damages
 - Disabled some of bloat items/blocks (wip)
