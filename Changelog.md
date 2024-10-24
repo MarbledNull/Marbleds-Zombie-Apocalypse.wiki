@@ -9,6 +9,7 @@
 - Zombies can now summon aid (sometimes 1)
 - Zombies are now summoned when a Mutant is killed (up to 7)
 - Planes now explode and leave fire upon crash
+- Added Constant Music! Control the silence between music tracks
 - Added Guard Villagers! You can now find Military personnel(Guards) guarding and patrolling villages. They wield Machetes, Pistols, and Assault Rifles. There is also a secret Guard variant :)
 - Added Scorched Guns 2! Currently removing all extra content such as guns, armors, ect. Only leaving some decorative blocks, turrets, grenades, and ammo boxes
 - Several performance tweaks
