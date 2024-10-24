@@ -2,6 +2,8 @@
 - Updated most mods to newest versions
 - Now has an official disclaimer
 - Now has a official wiki
+- Overhauled the main menu
+- All buttons now have hover sounds!
 - Cities are now enabled by default
 - Blood moons! a rare chance, a blood moon event can occur, increasing Zombie spawning
 - Zombies can now summon aid (sometimes 1)
