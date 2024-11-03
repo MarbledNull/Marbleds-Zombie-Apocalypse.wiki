@@ -1,7 +1,7 @@
-## 1.20.1-1.5.1
+## 1.5.1
 - Fixed crash upon startup
 
-## 1.20.1-1.5.0 "The October Update"
+## 1.5.0 "The October Update"
 - Updated most mods to newest versions
 - Now has an official disclaimer
 - Now has a official wiki
