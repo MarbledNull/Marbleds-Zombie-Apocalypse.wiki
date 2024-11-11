@@ -1,3 +1,7 @@
+## 1.5.2
+- Fixed broken quests
+- Small tweaks
+
 ## 1.5.1
 - Fixed crash upon startup
 
