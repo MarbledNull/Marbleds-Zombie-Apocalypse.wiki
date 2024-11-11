@@ -1,6 +1,7 @@
 ## 1.5.2
 - Fixed broken quests
 - Small tweaks
+- Removed partnership button
 
 ## 1.5.1
 - Fixed crash upon startup
