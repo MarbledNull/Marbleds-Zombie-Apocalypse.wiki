@@ -1,6 +1,6 @@
 ## 1.5.2
 - Fixed broken quests
-- Small tweaks
+- Removed "Special Delivery" and "Reinforcements" quests temporarily
 - Removed partnership button
 
 ## 1.5.1
