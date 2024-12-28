@@ -1,3 +1,6 @@
+## 1.6.0 "The Berserk Update"
+- Indevelopment!
+
 ## 1.5.2
 - Fixed broken quests
 - Removed "Special Delivery" and "Reinforcements" quests temporarily
